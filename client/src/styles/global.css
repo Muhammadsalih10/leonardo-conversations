@@ -1,0 +1,81 @@
+/*
+ * Design tokens from the style guide (docs/design/). Change colours, fonts and spacing
+ * here only, so every component stays consistent. Contrast ratios are against --color-bg.
+ */
+:root {
+  --color-bg: #f3ebdd; /* Parchment */
+  --color-surface: #fffdf8; /* Vellum: bubbles, cards */
+  --color-surface-alt: #fbf6ec; /* Header, sidebar */
+  --color-chip: #eadfcb; /* System events */
+  --color-text: #2b2118; /* Iron-gall ink, 13.3:1 */
+  --color-text-soft: #4a3d30; /* 8.9:1 */
+  --color-muted: #6b5b4b; /* Sepia labels, 5.5:1 */
+  --color-accent: #9a3b1b; /* Sanguine (red chalk), 5.9:1; white on it 7.0:1 */
+  --color-accent-hover: #7d2f14;
+  --color-accent-tint: #f6e6dd;
+  --color-on-accent: #ffffff;
+  --color-on-accent-soft: #f6dccf;
+  --color-border: #b8a88f; /* Borders only, never text */
+  --color-border-soft: #e2d5be;
+  --color-rule: #d9cbb2;
+
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+
+  --radius-control: 12px;
+  --radius-card: 16px;
+  --touch-target: 44px;
+  --focus-ring: 3px solid var(--color-text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+/* Visible focus ring on everything focusable (NFR 2.1). */
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* NFR 2.3: no animation for users who ask for reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
