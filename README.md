@@ -50,7 +50,7 @@ scripts/    one-off setup scripts (GitHub labels, milestones, issues)
 | -------- | -------------------------------------- |
 | Muhammad | Frontend/UI, GitHub & process          |
 | _name_   | Backend / conversation engine          |
-| _name_   | Dialogue content & historical research |
+| Ethan    | Dialogue content & historical research |
 | _name_   | Testing, QA & security                 |
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how we work.
