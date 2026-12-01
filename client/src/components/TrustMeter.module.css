@@ -1,0 +1,62 @@
+.meter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.caption {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.dots {
+  display: flex;
+  gap: 4px;
+}
+
+.filled,
+.empty {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  transition: background-color 300ms ease;
+}
+
+.filled {
+  background: var(--color-accent);
+}
+
+.empty {
+  border: 2px solid var(--color-border);
+}
+
+.label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.compact {
+  gap: 6px;
+}
+
+.compact .caption,
+.compact .label {
+  font-size: 13px;
+}
+
+.compact .filled,
+.compact .empty {
+  width: 9px;
+  height: 9px;
+}
+
+.compact .empty {
+  border-width: 1.5px;
+}
+
+.compact .dots {
+  gap: 3px;
+}
