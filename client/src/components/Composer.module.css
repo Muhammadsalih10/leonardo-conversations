@@ -1,0 +1,107 @@
+/* Styles for the reply area: choices and the free-text question box. */
+
+.choices {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.choice,
+.locked {
+  width: 100%;
+  min-height: 52px;
+  height: 100%;
+  text-align: left;
+  padding: 12px 16px;
+  border-radius: var(--radius-control);
+}
+
+.choice {
+  border: 1.5px solid var(--color-accent);
+  background: var(--color-surface);
+  transition: background-color 150ms ease;
+}
+
+.choice:hover:not(:disabled) {
+  background: var(--color-accent-tint);
+}
+
+.choice:disabled {
+  opacity: 0.6;
+}
+
+.locked {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  border: 1.5px dashed var(--color-border);
+  background: transparent;
+  color: var(--color-muted);
+}
+
+.locked svg {
+  flex: none;
+  margin-top: 4px;
+}
+
+.lockedReason {
+  display: block;
+  font-size: 14px;
+}
+
+.askForm {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.askRow {
+  display: flex;
+  gap: 10px;
+}
+
+.askInput {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.askInput::placeholder {
+  color: var(--color-muted);
+}
+
+.askInput[aria-invalid='true'] {
+  border-color: var(--color-accent);
+}
+
+.askError {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.askCount {
+  font-size: 13px;
+  color: var(--color-muted);
+  text-align: right;
+}
+
+@media (max-width: 640px) {
+  .choices {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .choice,
+  .locked {
+    min-height: 48px;
+    padding: 10px 14px;
+  }
+}
