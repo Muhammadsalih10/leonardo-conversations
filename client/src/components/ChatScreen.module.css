@@ -1,0 +1,62 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Only the messages scroll; the reply area stays visible at the bottom. */
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--space-4) 40px var(--space-2);
+}
+
+.composer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 840px;
+  margin-inline: auto;
+  padding: var(--space-2) 40px var(--space-3);
+}
+
+.composer h2:focus {
+  outline: none;
+}
+
+.composer h2:focus-visible {
+  outline: var(--focus-ring);
+}
+
+@media (max-width: 640px) {
+  .scroll {
+    padding: var(--space-2);
+  }
+
+  .composer {
+    padding: 12px var(--space-2) var(--space-2);
+    background: var(--color-surface-alt);
+    border-top: 1px solid var(--color-rule);
+    gap: 8px;
+  }
+
+  .composer :global(.eyebrow) {
+    font-size: 12px;
+  }
+}
