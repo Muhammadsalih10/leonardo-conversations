@@ -51,6 +51,6 @@ scripts/    one-off setup scripts (GitHub labels, milestones, issues)
 | Muhammad | Frontend/UI, GitHub & process          |
 | Salem    | Backend / conversation engine          |
 | Ethan    | Dialogue content & historical research |
-| _name_   | Testing, QA & security                 |
+| Jacob   | Testing, QA & security                 |
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how we work.
