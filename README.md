@@ -49,7 +49,7 @@ scripts/    one-off setup scripts (GitHub labels, milestones, issues)
 | Name     | Role                                   |
 | -------- | -------------------------------------- |
 | Muhammad | Frontend/UI, GitHub & process          |
-| Salem   | Backend / conversation engine          |
+| Salem    | Backend / conversation engine          |
 | Ethan    | Dialogue content & historical research |
 | _name_   | Testing, QA & security                 |
 
