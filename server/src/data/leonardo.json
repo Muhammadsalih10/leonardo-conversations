@@ -457,6 +457,7 @@
       "unlocks": ["F4", "F8"],
       "ending": {
         "id": "apprentice",
+        "title": "The Apprentice",
         "description": "What happened next: the wing never left the ground. None of Leonardo's flying machines would have worked, because the materials were too heavy and human muscle is not strong enough. Your time in his workshop was not wasted, though. In 1515 King Francis I was greeted at Lyons by a walking mechanical lion that Leonardo built. And not long after your visit, he began a portrait of a Florentine merchant's wife, the painting we now call the Mona Lisa."
       }
     },
@@ -466,6 +467,7 @@
       "unlocks": ["F13", "F2"],
       "ending": {
         "id": "keeper",
+        "title": "Keeper of the Notebooks",
         "description": "What happened next: Leonardo's great book on the body was never written, and his findings sat unappreciated for centuries. He died at Clos Lucé in France on 2 May 1519, and his will left his manuscripts and sketches to his friend Melzi. The notebooks survived because people like you cared enough to keep them safe."
       }
     },
@@ -475,6 +477,7 @@
       "unlocks": ["F7"],
       "ending": {
         "id": "messenger",
+        "title": "The Duke's Messenger",
         "description": "What happened next: you carried the message to the Duke, and Leonardo kept his deepest secrets to himself. His Last Supper, painted on dry plaster, never stuck well to the wall and has needed a great deal of conservation ever since. And it is said that when French soldiers took Milan in 1499, they used his clay horse for target practice."
       }
     },
@@ -484,6 +487,7 @@
       "unlocks": ["F9", "F3"],
       "ending": {
         "id": "door",
+        "title": "Shown the Door",
         "description": "What happened next: Leonardo turned back to his wall and never spoke of you again. He kept starting grand things and leaving them unfinished. A Pope is reported to have complained that he thought about the end of a work before beginning it. Years later, legend placed King Francis I at his deathbed, but the famous painting of that scene is an invention."
       }
     }
