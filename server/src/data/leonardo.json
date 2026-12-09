@@ -127,7 +127,7 @@
     "wall-3": {
       "text": "Slow? Ha! Wet plaster dries before I have finished thinking, so I am trying something new: dry plaster. Now I may change my mind as often as I please, and believe me, I please often.",
       "mood": "delighted",
-      "unlocks": "F5",
+      "unlocks": ["F5"],
       "choices": [
         {
           "id": "wall-clever",
@@ -202,7 +202,7 @@
     "letter-1": {
       "text": "I wrote that I could build bridges for armies and machines for war, and only at the very end, almost as an afterthought, that I can also paint. Art came last, amico; it is not what a duke wants to hear first!",
       "mood": "pleased",
-      "unlocks": "F1",
+      "unlocks": ["F1"],
       "choices": [
         {
           "id": "letter-engineer",
@@ -231,7 +231,7 @@
     "horse-1": {
       "text": "Come, come, look at my horse! A giant bronze horse for the Duke, in honour of his father, Francesco Sforza. Nothing like it has ever been cast, and I have hardly slept since I began.",
       "mood": "delighted",
-      "unlocks": "F6",
+      "unlocks": ["F6"],
       "choices": [
         {
           "id": "horse-size",
@@ -277,7 +277,7 @@
     "notes-1": {
       "text": "Look, look, but touch nothing! Pages and pages: water, birds, faces, machines, and the odd riddle for anyone clever enough to find it. And yes, all of it backwards.",
       "mood": "pleased",
-      "unlocks": "F10",
+      "unlocks": ["F10"],
       "choices": [
         {
           "id": "notes-why",
@@ -294,7 +294,7 @@
     "notes-2": {
       "text": "Right to left, yes! Hold it to a mirror and it reads easily; the letters are perfectly ordinary. Secrecy? My left hand? Habit? A magician never explains, my friend, so what do you think?",
       "mood": "pleased",
-      "unlocks": "F11",
+      "unlocks": ["F11"],
       "choices": [
         {
           "id": "notes-secrecy",
@@ -329,7 +329,7 @@
     "salai-1": {
       "text": "That boy! Madonna, that boy! Salai, the little devil, and how he earns the name; he came to my house at ten, and he has been stealing sweets ever since.",
       "mood": "neutral",
-      "unlocks": "F16",
+      "unlocks": ["F16"],
       "choices": [
         {
           "id": "salai-why",
@@ -359,7 +359,7 @@
     "flight-1": {
       "text": "Birds! Look at the swifts at that window; they hang on the air as if it were a table. It is said I buy caged birds at the market just to open their doors. I will neither confirm nor deny it. A man needs a little mystery.",
       "mood": "pleased",
-      "unlocks": "F15",
+      "unlocks": ["F15"],
       "choices": [
         {
           "id": "flight-wing",
@@ -378,7 +378,7 @@
     "flight-2": {
       "text": "Come closer. Cane for the bones, linen for the skin, and joints like the wing of a bat. It will work, amico, I am sure of it. Nearly sure. The part with the man's arms, I am still thinking about.",
       "mood": "delighted",
-      "unlocks": "F14",
+      "unlocks": ["F14"],
       "choices": [
         {
           "id": "flight-help",
@@ -407,7 +407,7 @@
     "anatomy-1": {
       "text": "Ah, you noticed those. Not many do. I draw what lies under the skin, how an arm knows to bend, how a smile pulls on the face. A painter who does not know what is beneath paints a puppet. Do keep it between us.",
       "mood": "neutral",
-      "unlocks": "F12",
+      "unlocks": ["F12"],
       "choices": [
         {
           "id": "anatomy-more",
