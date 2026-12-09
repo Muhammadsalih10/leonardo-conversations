@@ -28,6 +28,7 @@
         { "id": "hub-duke", "text": "Tell me about the Duke.", "next": "duke-1" },
         { "id": "hub-horse", "text": "What is that enormous model?", "next": "horse-1" },
         { "id": "hub-salai", "text": "Who is that boy running past?", "next": "salai-1" },
+        { "id": "hub-letter", "text": "Ask about your letter to the Duke.", "next": "letter-1", "minTrust": 3 },
         {
           "id": "hub-notebooks",
           "text": "May I see your notebooks?",
