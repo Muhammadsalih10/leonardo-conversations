@@ -4,8 +4,8 @@ import type { Dialogue } from './types.js';
 const MOODS = ['neutral', 'pleased', 'wary', 'delighted'];
 
 /**
- * Thrown when the dialogue file is broken. The message lists every problem found,
- * so the content writer can fix them all in one go.
+ * Displayed when the dialogue file is broken. The message lists every problem found,
+ * so the content writer can fix them all together.
  */
 export class DialogueError extends Error {
   /**
@@ -19,12 +19,12 @@ export class DialogueError extends Error {
 }
 
 /**
- * Checks that parsed JSON is a valid dialogue (FR 1.2).
- * Checks the shape of every node, that every `next` points to a real node,
+ * Checks that JSON is a valid dialogue (FR 1.2).
+ * Checks the shape of every nodeand that every `next` points to a real node,
  * and that every unlocked notebook entry exists and has a source (FR 5.2).
  * @param {unknown} data - Parsed JSON.
- * @returns {Dialogue} The same data, now typed.
- * @throws {DialogueError} If anything is wrong.
+ * @returns {Dialogue} The same data now typed.
+ * @throws {DialogueError} For If anything is wrong.
  */
 export function validateDialogue(data: unknown): Dialogue {
   const problems: string[] = [];
@@ -92,8 +92,8 @@ export function validateDialogue(data: unknown): Dialogue {
 }
 
 /**
- * Reads and validates a dialogue file. Called once when the server starts,
- * so a broken file stops the server instead of failing in front of a user (FR 1.2).
+ * Reads and validates a dialogue file. Called after the server starts,
+ * so a broken file stops the server instead of failing when the user ison it (FR 1.2).
  * @param {string | URL} path - Path to the JSON file.
  * @returns {Dialogue} The validated dialogue.
  * @throws {DialogueError} If the file is not valid JSON or fails validation.
