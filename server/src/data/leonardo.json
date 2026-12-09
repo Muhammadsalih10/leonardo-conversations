@@ -1,0 +1,625 @@
+{
+  "startTrust": 2,
+  "nodes": {
+    "start": {
+      "text": "Ah! A visitor, and with such an interesting face. Mind the plaster dust, amico mio; the Duke wants his wall finished and the apostles will not stop arguing about where to sit. So, what brings you to my workshop?",
+      "mood": "neutral",
+      "choices": [
+        {
+          "id": "start-admire",
+          "text": "What a remarkable workshop, Maestro.",
+          "next": "hub",
+          "trust": 1
+        },
+        {
+          "id": "start-duke",
+          "text": "I am here on the Duke's business.",
+          "next": "duke-1",
+          "trust": -1
+        },
+        {
+          "id": "start-curious",
+          "text": "I am just curious.",
+          "next": "hub"
+        }
+      ]
+    },
+    "hub": {
+      "text": "Well? What shall we look at next? Choose quickly, or slowly; I may wander off anyway.",
+      "mood": "neutral",
+      "choices": [
+        {
+          "id": "hub-wall",
+          "text": "Show me the painting on the wall.",
+          "next": "wall-1"
+        },
+        {
+          "id": "hub-duke",
+          "text": "Tell me about the Duke.",
+          "next": "duke-1"
+        },
+        {
+          "id": "hub-horse",
+          "text": "What is that enormous model?",
+          "next": "horse-1"
+        },
+        {
+          "id": "hub-salai",
+          "text": "Who is that boy running past?",
+          "next": "salai-1"
+        },
+        {
+          "id": "hub-letter",
+          "text": "Ask about your letter to the Duke.",
+          "next": "letter-1",
+          "minTrust": 3
+        },
+        {
+          "id": "hub-notebooks",
+          "text": "May I see your notebooks?",
+          "next": "notes-1",
+          "minTrust": 3
+        },
+        {
+          "id": "hub-flight",
+          "text": "Do you ever think about flight?",
+          "next": "flight-1",
+          "minTrust": 4
+        },
+        {
+          "id": "hub-anatomy",
+          "text": "What are those sketches of the body?",
+          "next": "anatomy-1",
+          "minTrust": 4
+        },
+        {
+          "id": "hub-leave",
+          "text": "I should let you work.",
+          "next": "exit-check"
+        }
+      ]
+    },
+    "wall-1": {
+      "text": "Behold: the Last Supper! The moment Christ says one of them will betray him, and every face must show a different shock. Some I have caught; the rest are still wandering Milan, unaware they belong to me.",
+      "mood": "pleased",
+      "choices": [
+        {
+          "id": "wall-faces",
+          "text": "Where do you find such faces?",
+          "next": "wall-2",
+          "trust": 1
+        },
+        {
+          "id": "wall-slow",
+          "text": "Why does it take so long?",
+          "next": "wall-3"
+        }
+      ]
+    },
+    "wall-2": {
+      "text": "The street, the market, the tavern; wherever a man is startled, I follow him with my eyes and a very small notebook. Poor Judas still hides from me, the scoundrel.",
+      "mood": "pleased",
+      "choices": [
+        {
+          "id": "wall-treasurer",
+          "text": "Try the Duke's treasurer.",
+          "next": "wall-2b",
+          "trust": 1
+        },
+        {
+          "id": "wall-2-back",
+          "text": "I will let you keep looking.",
+          "next": "hub"
+        }
+      ]
+    },
+    "wall-2b": {
+      "text": "Ha! The treasurer! The man frowns at every coin as if it insulted his mother. Perfect! I shall pretend I never heard you say it, and steal his face.",
+      "mood": "delighted",
+      "choices": [
+        {
+          "id": "wall-2b-slow",
+          "text": "And why is the painting so slow?",
+          "next": "wall-3"
+        }
+      ]
+    },
+    "wall-3": {
+      "text": "Slow? Ha! Wet plaster dries before I have finished thinking, so I am trying something new: dry plaster. Now I may change my mind as often as I please, and believe me, I please often.",
+      "mood": "delighted",
+      "unlocks": ["F5"],
+      "choices": [
+        {
+          "id": "wall-clever",
+          "text": "Clever. A painter who can change his mind.",
+          "next": "hub",
+          "trust": 1
+        },
+        {
+          "id": "wall-safe",
+          "text": "Is that safe for the wall?",
+          "next": "wall-4"
+        }
+      ]
+    },
+    "wall-4": {
+      "text": "Safe? Pah! The paint may grip a little less firmly than I would like, but a genius does not fear his own method. It will outlast us all. Probably.",
+      "mood": "neutral",
+      "choices": [
+        {
+          "id": "wall-4-back",
+          "text": "I see. Let us talk of something else.",
+          "next": "hub"
+        }
+      ]
+    },
+    "duke-1": {
+      "text": "The Duke counts the days; I count the brushstrokes. A painting is finished when it is right, not when the calendar says so! Now tell me honestly: whose side are you on?",
+      "mood": "wary",
+      "choices": [
+        {
+          "id": "duke-defend",
+          "text": "Great work takes the time it takes.",
+          "next": "duke-2",
+          "trust": 2
+        },
+        {
+          "id": "duke-side",
+          "text": "He is paying you. You should keep your word.",
+          "next": "duke-3",
+          "trust": -2
+        }
+      ]
+    },
+    "duke-2": {
+      "text": "At last, a man of sense! The Duke can be generous, when he remembers I exist and when I remember to finish things. When I first came to Milan, I wrote him a letter listing everything I could do.",
+      "mood": "pleased",
+      "choices": [
+        {
+          "id": "duke-letter",
+          "text": "What did you put in the letter?",
+          "next": "letter-1",
+          "trust": 1
+        },
+        {
+          "id": "duke-2-back",
+          "text": "Another time, perhaps.",
+          "next": "hub"
+        }
+      ]
+    },
+    "duke-3": {
+      "text": "Hm. Easy words, from someone who has never been asked to paint the impossible on a wall. Off you go; I am sure you will find your own way out.",
+      "mood": "wary",
+      "choices": [
+        {
+          "id": "duke-3-wait",
+          "text": "Say nothing and wait.",
+          "next": "hub"
+        }
+      ]
+    },
+    "letter-1": {
+      "text": "I wrote that I could build bridges for armies and machines for war, and only at the very end, almost as an afterthought, that I can also paint. Art came last, amico; it is not what a duke wants to hear first!",
+      "mood": "pleased",
+      "unlocks": ["F1"],
+      "choices": [
+        {
+          "id": "letter-engineer",
+          "text": "So you are an engineer first?",
+          "next": "letter-2",
+          "trust": 1
+        },
+        {
+          "id": "letter-1-back",
+          "text": "Fascinating. What else is there?",
+          "next": "hub"
+        }
+      ]
+    },
+    "letter-2": {
+      "text": "A man must eat! Dukes pay far more for cannons than for paintings, so I became very good at explaining cannons. Paintings I do for love, and sometimes not at all.",
+      "mood": "neutral",
+      "choices": [
+        {
+          "id": "letter-2-back",
+          "text": "Practical, Maestro.",
+          "next": "hub"
+        }
+      ]
+    },
+    "horse-1": {
+      "text": "Come, come, look at my horse! A giant bronze horse for the Duke, in honour of his father, Francesco Sforza. Nothing like it has ever been cast, and I have hardly slept since I began.",
+      "mood": "delighted",
+      "unlocks": ["F6"],
+      "choices": [
+        {
+          "id": "horse-size",
+          "text": "How big will it be?",
+          "next": "horse-2"
+        },
+        {
+          "id": "horse-finish",
+          "text": "Will it ever be finished?",
+          "next": "horse-3",
+          "trust": 1
+        }
+      ]
+    },
+    "horse-2": {
+      "text": "Bigger than any horse ever cast! The bronze alone costs a fortune, and everyone has opinions about how I should spend it. I listen to none of them, naturally.",
+      "mood": "pleased",
+      "choices": [
+        {
+          "id": "horse-2-back",
+          "text": "Remarkable. What else is here?",
+          "next": "hub"
+        }
+      ]
+    },
+    "horse-3": {
+      "text": "Finished? Ah... not if war comes. A prince in trouble melts his bronze into cannons, not horses, and there is always talk of war.",
+      "mood": "wary",
+      "choices": [
+        {
+          "id": "horse-comfort",
+          "text": "I hope you finish it, Maestro.",
+          "next": "hub",
+          "trust": 1
+        },
+        {
+          "id": "horse-3-back",
+          "text": "Let us talk of something else.",
+          "next": "hub"
+        }
+      ]
+    },
+    "notes-1": {
+      "text": "Look, look, but touch nothing! Pages and pages: water, birds, faces, machines, and the odd riddle for anyone clever enough to find it. And yes, all of it backwards.",
+      "mood": "pleased",
+      "unlocks": ["F10"],
+      "choices": [
+        {
+          "id": "notes-why",
+          "text": "Why do you write backwards?",
+          "next": "notes-2"
+        },
+        {
+          "id": "notes-pages",
+          "text": "So many pages!",
+          "next": "notes-3"
+        }
+      ]
+    },
+    "notes-2": {
+      "text": "Right to left, yes! Hold it to a mirror and it reads easily; the letters are perfectly ordinary. Secrecy? My left hand? Habit? A magician never explains, my friend, so what do you think?",
+      "mood": "pleased",
+      "unlocks": ["F11"],
+      "choices": [
+        {
+          "id": "notes-secrecy",
+          "text": "Secrecy. You trust no one.",
+          "next": "notes-3"
+        },
+        {
+          "id": "notes-left",
+          "text": "Because you are left-handed.",
+          "next": "notes-3",
+          "trust": 1
+        }
+      ]
+    },
+    "notes-3": {
+      "text": "I write down everything: water, birds, faces in the crowd, whatever catches my eye. If I do not, it vanishes, and then where was I? Ah, yes.",
+      "mood": "pleased",
+      "choices": [
+        {
+          "id": "notes-birds",
+          "text": "Birds? Tell me about them.",
+          "next": "flight-1",
+          "minTrust": 4
+        },
+        {
+          "id": "notes-3-back",
+          "text": "I should not keep you from your work.",
+          "next": "hub"
+        }
+      ]
+    },
+    "salai-1": {
+      "text": "That boy! Madonna, that boy! Salai, the little devil, and how he earns the name; he came to my house at ten, and he has been stealing sweets ever since.",
+      "mood": "neutral",
+      "unlocks": ["F16"],
+      "choices": [
+        {
+          "id": "salai-why",
+          "text": "Why do you keep him?",
+          "next": "salai-2",
+          "trust": 1
+        },
+        {
+          "id": "salai-away",
+          "text": "Send him away.",
+          "next": "hub",
+          "trust": -1
+        }
+      ]
+    },
+    "salai-2": {
+      "text": "Thief, liar, stubborn, greedy; I have written it all down, so no one can say I was not warned! And yet the boy has talent, and the house is dull without him.",
+      "mood": "pleased",
+      "choices": [
+        {
+          "id": "salai-2-back",
+          "text": "Sounds like family.",
+          "next": "hub"
+        }
+      ]
+    },
+    "flight-1": {
+      "text": "Birds! Look at the swifts at that window; they hang on the air as if it were a table. It is said I buy caged birds at the market just to open their doors. I will neither confirm nor deny it. A man needs a little mystery.",
+      "mood": "pleased",
+      "unlocks": ["F15"],
+      "choices": [
+        {
+          "id": "flight-wing",
+          "text": "Could you build a wing of your own?",
+          "next": "flight-2",
+          "trust": 1
+        },
+        {
+          "id": "flight-no",
+          "text": "Men cannot fly, Maestro.",
+          "next": "flight-3",
+          "trust": -1
+        }
+      ]
+    },
+    "flight-2": {
+      "text": "Come closer. Cane for the bones, linen for the skin, and joints like the wing of a bat. It will work, amico, I am sure of it. Nearly sure. The part with the man's arms, I am still thinking about.",
+      "mood": "delighted",
+      "unlocks": ["F14"],
+      "choices": [
+        {
+          "id": "flight-help",
+          "text": "I have patient eyes. Let me help you build it.",
+          "next": "end-apprentice",
+          "trust": 1
+        },
+        {
+          "id": "flight-2-back",
+          "text": "Remarkable. I will leave you to it.",
+          "next": "hub"
+        }
+      ]
+    },
+    "flight-3": {
+      "text": "Cannot? That word! I have heard it about bridges, about bronze horses, about everything worth doing. Go and stand under a swift and say it again. Now, I had work to do a moment ago. Where did I put it?",
+      "mood": "wary",
+      "choices": [
+        {
+          "id": "flight-3-back",
+          "text": "Back away quietly.",
+          "next": "hub"
+        }
+      ]
+    },
+    "anatomy-1": {
+      "text": "Ah, you noticed those. Not many do. I draw what lies under the skin, how an arm knows to bend, how a smile pulls on the face. A painter who does not know what is beneath paints a puppet. Do keep it between us.",
+      "mood": "neutral",
+      "unlocks": ["F12"],
+      "choices": [
+        {
+          "id": "anatomy-more",
+          "text": "Tell me more. I am fascinated.",
+          "next": "anatomy-2",
+          "trust": 1
+        },
+        {
+          "id": "anatomy-forbidden",
+          "text": "Surely that is forbidden?",
+          "next": "hub",
+          "trust": -2
+        }
+      ]
+    },
+    "anatomy-2": {
+      "text": "One day I shall write it all down in a great book: every muscle, every vessel, each in its proper order. Order! Imagine me with order. Perhaps I will even finish it. Do not laugh.",
+      "mood": "delighted",
+      "choices": [
+        {
+          "id": "anatomy-read",
+          "text": "I would read it.",
+          "next": "hub",
+          "trust": 1
+        }
+      ]
+    },
+    "exit-check": {
+      "routes": [
+        {
+          "maxTrust": 0,
+          "next": "end-door"
+        },
+        {
+          "minTrust": 5,
+          "visited": ["notes-1", "anatomy-1"],
+          "next": "end-keeper"
+        },
+        {
+          "next": "end-messenger"
+        }
+      ]
+    },
+    "end-apprentice": {
+      "text": "Then come back at dawn, amico, and grind my pigments. And do not touch the wing; it is sulking.",
+      "mood": "delighted",
+      "unlocks": ["F4", "F8"],
+      "ending": {
+        "id": "apprentice",
+        "title": "The Apprentice",
+        "description": "What happened next: the wing never left the ground. None of Leonardo's flying machines would have worked, because the materials were too heavy and human muscle is not strong enough. Your time in his workshop was not wasted, though. In 1515 King Francis I was greeted at Lyons by a walking mechanical lion that Leonardo built. And not long after your visit, he began a portrait of a Florentine merchant's wife, the painting we now call the Mona Lisa."
+      }
+    },
+    "end-keeper": {
+      "text": "Take this notebook and guard it with your life. Read it in a mirror if you must, and if anyone asks, you never saw it.",
+      "mood": "delighted",
+      "unlocks": ["F13", "F2"],
+      "ending": {
+        "id": "keeper",
+        "title": "Keeper of the Notebooks",
+        "description": "What happened next: Leonardo's great book on the body was never written, and his findings sat unappreciated for centuries. He died at Clos Lucé in France on 2 May 1519, and his will left his manuscripts and sketches to his friend Melzi. The notebooks survived because people like you cared enough to keep them safe."
+      }
+    },
+    "end-messenger": {
+      "text": "Go well. And if you see the Duke, tell him the apostles are nearly seated. Nearly. Say 'nearly' firmly.",
+      "mood": "neutral",
+      "unlocks": ["F7"],
+      "ending": {
+        "id": "messenger",
+        "title": "The Duke's Messenger",
+        "description": "What happened next: you carried the message to the Duke, and Leonardo kept his deepest secrets to himself. His Last Supper, painted on dry plaster, never stuck well to the wall and has needed a great deal of conservation ever since. And it is said that when French soldiers took Milan in 1499, they used his clay horse for target practice."
+      }
+    },
+    "end-door": {
+      "text": "Then go. The door is behind you.",
+      "mood": "wary",
+      "unlocks": ["F9", "F3"],
+      "ending": {
+        "id": "door",
+        "title": "Shown the Door",
+        "description": "What happened next: Leonardo turned back to his wall and never spoke of you again. He kept starting grand things and leaving them unfinished. A Pope is reported to have complained that he thought about the end of a work before beginning it. Years later, legend placed King Francis I at his deathbed, but the famous painting of that scene is an invention."
+      }
+    }
+  },
+  "notebook": {
+    "F1": {
+      "title": "The job application",
+      "summary": "Leonardo's letter to Duke Ludovico led with his skills as a military engineer and mentioned his art only at the end.",
+      "source": {
+        "label": "Biblioteca Ambrosiana. (n.d.). Codex Atlanticus, f. 1082r. Google Arts & Culture.",
+        "url": "https://artsandculture.google.com/asset/letter-to-ludovico-il-moro-0023/DAEncWvZmqoodA"
+      }
+    },
+    "F5": {
+      "title": "Painting on dry plaster",
+      "summary": "He painted the Last Supper on dry plaster instead of wet, so the paint never stuck well and the work has needed a lot of conservation.",
+      "source": {
+        "label": "Smarthistory. (n.d.). Leonardo, Last Supper.",
+        "url": "https://smarthistory.org/leonardo-last-supper"
+      }
+    },
+    "F6": {
+      "title": "The Sforza horse",
+      "summary": "A huge bronze horse planned in honour of Francesco Sforza. It was abandoned when the French reached Milan in 1499.",
+      "source": {
+        "label": "Royal Collection Trust. (n.d.). The Sforza monument.",
+        "url": "https://www.rct.uk/collection/themes/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-buckingham/the-sforza-monument"
+      }
+    },
+    "F10": {
+      "title": "Mirror writing",
+      "summary": "About 7,000 pages of his notes survive, and he wrote most of them in reverse.",
+      "source": {
+        "label": "Artnet News. (n.d.). Art Bites: Why did Leonardo use mirror writing?",
+        "url": "https://news.artnet.com/art-world/art-bites-leonardo-mirror-writing-2473530"
+      }
+    },
+    "F11": {
+      "title": "Reading the mirror script",
+      "summary": "The script runs right to left, but the letter shapes are ordinary and it becomes readable with practice. Nobody knows for sure why he did it.",
+      "source": {
+        "label": "Victoria and Albert Museum. (n.d.). Leonardo da Vinci's notebooks.",
+        "url": "https://www.vam.ac.uk/articles/leonardo-da-vincis-notebooks"
+      }
+    },
+    "F16": {
+      "title": "Salai, the little devil",
+      "summary": "Salai joined the household at about ten in 1490. Leonardo's notes call him a thief, liar, stubborn and greedy, yet he stayed for over 25 years.",
+      "source": {
+        "label": "Finestre sull'Arte. (n.d.). Gian Giacomo Caprotti known as the Salai.",
+        "url": "https://www.finestresullarte.info/en/works-and-artists/gian-giacomo-caprotti-known-as-the-salai-the-thief-and-liar-pupil-of-leonardo-da-vinci"
+      }
+    },
+    "F15": {
+      "title": "Birds set free",
+      "summary": "Vasari says he bought caged birds at the market and set them free. It is a story from his early biographer, not a proven fact.",
+      "source": {
+        "label": "Artnet News. (n.d.). Art Bites: Leonardo, birds and flight.",
+        "url": "https://news.artnet.com/art-world/art-bites-leonardo-birds-flight-2478047"
+      }
+    },
+    "F14": {
+      "title": "Machines for flying",
+      "summary": "None of his flying machines would have worked: the materials were too heavy and human muscle power is not enough.",
+      "source": {
+        "label": "History Hit. (n.d.). 10 of Leonardo da Vinci's most important inventions.",
+        "url": "https://www.historyhit.com/leonardo-da-vincis-most-important-inventions/"
+      }
+    },
+    "F12": {
+      "title": "Studying the body",
+      "summary": "He planned an illustrated treatise on anatomy and dissected about 30 corpses over his life.",
+      "source": {
+        "label": "Royal Collection Trust. (n.d.). The major organs and vessels (RCIN 912597).",
+        "url": "https://rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-palace-of/the-major-organs-and-vessels"
+      }
+    },
+    "F4": {
+      "title": "The mechanical lion",
+      "summary": "In 1515 Francis I was greeted at Lyons by a walking mechanical lion that Leonardo built.",
+      "source": {
+        "label": "Smithsonian Magazine. (n.d.). Explore France's Loire Valley in the footsteps of Leonardo da Vinci.",
+        "url": "https://www.smithsonianmag.com/travel/explore-frances-loire-valley-in-footsteps-of-leonardo-da-vinci-180971039/"
+      }
+    },
+    "F8": {
+      "title": "The Mona Lisa",
+      "summary": "The Mona Lisa is believed to show the wife of the Florentine merchant Francesco del Giocondo. Vasari says he worked on it for over four years and never delivered it.",
+      "source": {
+        "label": "Oxford University Press. (n.d.). Leonardo da Vinci (masterworks). OUPblog.",
+        "url": "https://blog.oup.com/?p=141737"
+      }
+    },
+    "F13": {
+      "title": "The book that was never written",
+      "summary": "The anatomy treatise was never written, and his findings sat unappreciated for centuries.",
+      "source": {
+        "label": "Royal Collection Trust. (n.d.). Recto: The heart compared to a seed.",
+        "url": "https://www.rct.uk/group/54/recto-the-heart-compared-to-a-seed-verso-the-vessels-of-liver-spleen-and-kidneys"
+      }
+    },
+    "F2": {
+      "title": "His last home",
+      "summary": "He died at Clos Lucé on 2 May 1519. His will, dated 23 April 1519, left his manuscripts and sketches to Melzi.",
+      "source": {
+        "label": "Château du Clos Lucé. (n.d.). Explore Leonardo da Vinci's last home. Google Arts & Culture.",
+        "url": "https://artsandculture.google.com/story/pQVxYiKQmcknbw"
+      }
+    },
+    "F7": {
+      "title": "Target practice",
+      "summary": "One story says French soldiers used the clay model of the horse for target practice.",
+      "source": {
+        "label": "History Hit. (n.d.). 10 of Leonardo da Vinci's most important inventions.",
+        "url": "https://www.historyhit.com/leonardo-da-vincis-most-important-inventions/"
+      }
+    },
+    "F9": {
+      "title": "The Pope's complaint",
+      "summary": "A Pope is reported to have complained that Leonardo thought about the end of a work before beginning it.",
+      "source": {
+        "label": "Smithsonian Magazine. (n.d.). New study suggests da Vinci had ADHD.",
+        "url": "https://www.smithsonianmag.com/smart-news/new-study-suggests-da-vinci-had-adhd-180972359/"
+      }
+    },
+    "F3": {
+      "title": "The deathbed legend",
+      "summary": "Francis I was not at his deathbed. The famous painting of that scene is an invention.",
+      "source": {
+        "label": "Château Royal d'Amboise. (n.d.). Leonardo's will and death. Google Arts & Culture.",
+        "url": "https://artsandculture.google.com/story/hgUh5c-h_1P_KA"
+      }
+    }
+  }
+}

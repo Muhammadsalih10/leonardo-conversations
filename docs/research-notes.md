@@ -21,9 +21,9 @@ Research for issue #14 (dialogue content and research). Each fact has an ID so d
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | --------------------- | ------------------------ | ------- |
 | F5  | He painted the Last Supper on dry plaster instead of wet, so the paint never stuck well to the wall. That is why it has needed so much conservation.                                                                  | Smarthistory (S5)                             | Last Supper           | Solid                    | [x]     |
 | F6  | The Sforza horse was meant to be a huge bronze equestrian monument to Ludovico's father Francesco. It was abandoned when the French reached Milan in 1499. Sources give the commission date as 1482 or the mid-1480s. | Royal Collection Trust (S6); History Hit (S7) | Unfinished            | Solid (dates vary)       | [x]     |
-| F7  | One story says French soldiers used the clay model of the horse for target practice.                                                                                                                                  | History Hit (S7)                              | Unfinished            | Legend: say "it is said" | [ ]     |
+| F7  | One story says French soldiers used the clay model of the horse for target practice.                                                                                                                                  | History Hit (S7)                              | Unfinished            | Legend: say "it is said" | [x]     |
 | F8  | The Mona Lisa is believed to show the wife of the Florentine merchant Francesco del Giocondo. Vasari says he worked on it for over four years and never delivered it.                                                 | OUP Blog (S8)                                 | Mona Lisa, unfinished | Solid                    | [x]     |
-| F9  | A Pope is reported to have complained that Leonardo thought about the end of a work before beginning it.                                                                                                              | Smithsonian Magazine (S9)                     | Personality           | Reported anecdote        | [ ]     |
+| F9  | A Pope is reported to have complained that Leonardo thought about the end of a work before beginning it.                                                                                                              | Smithsonian Magazine (S9)                     | Personality           | Reported anecdote        | [x]     |
 
 ## Notebooks and mirror writing
 
@@ -36,8 +36,8 @@ Research for issue #14 (dialogue content and research). Each fact has an ID so d
 
 | ID  | Fact                                                                                                              | Source                       | Topic               | Reliability | Checked |
 | --- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------- | ----------- | ------- |
-| F12 | He dissected about 30 corpses and planned an illustrated treatise on anatomy.                                     | Royal Collection Trust (S12) | Anatomy             | Solid       | [ ]     |
-| F13 | The anatomy treatise was never written, and his findings sat unappreciated for centuries.                         | Royal Collection Trust (S13) | Anatomy, unfinished | Solid       | [ ]     |
+| F12 | He dissected about 30 corpses and planned an illustrated treatise on anatomy.                                     | Royal Collection Trust (S12) | Anatomy             | Solid       | [x]     |
+| F13 | The anatomy treatise was never written, and his findings sat unappreciated for centuries.                         | Royal Collection Trust (S13) | Anatomy, unfinished | Solid       | [x]     |
 | F14 | None of his flying machines would have worked: the materials were too heavy and human muscle power is not enough. | History Hit (S7)             | Inventions          | Solid       | [x]     |
 
 ## Personality and stories
