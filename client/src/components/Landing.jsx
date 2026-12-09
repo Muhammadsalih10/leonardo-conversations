@@ -41,7 +41,7 @@ export default function Landing({ onBegin, isStarting = false, error = null }) {
                 {isStarting ? 'Opening the workshop…' : 'Begin the conversation'}
                 {!isStarting && <Icon name="send" />}
               </button>
-              <span className={styles.meta}>10–15 minutes · no sign-up · 3 endings</span>
+              <span className={styles.meta}>10–15 minutes · no sign-up · 4 endings</span>
             </div>
             {error && (
               <p className={styles.error} role="alert">
@@ -82,7 +82,7 @@ export default function Landing({ onBegin, isStarting = false, error = null }) {
                 3
               </span>
               <h3>Fill your notebook</h3>
-              <p>Collect real facts and sources, then find all three endings.</p>
+              <p>Collect real facts and sources, then find all four endings.</p>
             </li>
           </ol>
         </section>
