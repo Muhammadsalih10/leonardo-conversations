@@ -26,7 +26,7 @@ function play(choiceIds: string[], from?: Session): Session {
 }
 
 describe('trust helpers', () => {
-  it('clamps trust to 0–5 (boundary values, SE Week 11)', () => {
+  it('clamps trust to 0–5 (boundary values)', () => {
     expect(clampTrust(-1)).toBe(0);
     expect(clampTrust(0)).toBe(0);
     expect(clampTrust(5)).toBe(5);

@@ -2,13 +2,18 @@
  * The conversation engine (FR 1.3).
  *
  * Every function here is pure: it takes the dialogue and a session and returns a
- * new session or a view. It never touches Express, HTTP or storage, so it can be
- * unit-tested on its own (SE Week 11: "test conversation matching or validation
- * rules in isolation") and the routes stay thin (SE Week 10: separate the API from
- * the conversation logic).
+ * new session or a view. It doesn't touches Express, HTTP or storage, so it can be
+ * unit-tested on its own and the routes stay thin.
  */
 import { MAX_TRUST } from './types.js';
-import type { Choice, ConversationView, Dialogue, DialogueNode, Session, Speaker } from './types.js';
+import type {
+  Choice,
+  ConversationView,
+  Dialogue,
+  DialogueNode,
+  Session,
+  Speaker,
+} from './types.js';
 
 /** Stops a badly written set of router nodes looping forever. */
 const MAX_ROUTE_HOPS = 10;
@@ -58,7 +63,7 @@ export function clampTrust(value: number): number {
  * Says whether a choice is locked for the current trust (FR 2.2).
  * @param {Choice} choice - The choice.
  * @param {number} trust - Current trust.
- * @returns {boolean} True if the user cannot pick it yet.
+ * @returns {boolean} Checks true/false if the user cannot pick it yet.
  */
 export function isLocked(choice: Choice, trust: number): boolean {
   return choice.minTrust !== undefined && trust < choice.minTrust;
@@ -141,7 +146,11 @@ export function enterNode(dialogue: Dialogue, session: Session, nodeId: string):
  * @param {string[]} [endingsFound] - Endings to keep from an earlier run (used by restart).
  * @returns {Session} The new session.
  */
-export function createSession(dialogue: Dialogue, id: string, endingsFound: string[] = []): Session {
+export function createSession(
+  dialogue: Dialogue,
+  id: string,
+  endingsFound: string[] = [],
+): Session {
   const blank: Session = {
     id,
     nodeId: 'start',

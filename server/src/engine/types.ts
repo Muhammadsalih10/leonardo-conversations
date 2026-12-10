@@ -3,7 +3,7 @@
  *
  * Keeping the data shape in one module means the loader, the engine and the routes
  * all agree on it, and a change to the JSON format is made in one place
- * (information hiding, Parnas 1972; SE Week 10).
+ * (information hiding, Parnas 1972).
  */
 
 /** Leonardo's expression. Drives the portrait on the frontend (FR 3.4). */
