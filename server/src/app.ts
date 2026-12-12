@@ -22,13 +22,13 @@ export function createApp(
   clientOrigin = 'http://localhost:5173',
   dialogue: Dialogue = loadDialogue(new URL('./data/leonardo.json', import.meta.url)),
   store: SessionStore = new SessionStore(),
-    requestsPerMinute = 100,
+  requestsPerMinute = 100,
 ): Express {
   const app = express();
 
   app.use(helmet());
   app.use(cors({ origin: clientOrigin }));
-  
+
   // Rate limit: stops one client flooding the API. Over the limit gets 429 JSON (NFR 5.2).
   app.use(
     '/api',
