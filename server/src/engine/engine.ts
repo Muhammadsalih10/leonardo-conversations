@@ -76,7 +76,7 @@ export function isLocked(choice: Choice, trust: number): boolean {
  * @param {string} text - The line.
  * @returns {Session} The new session.
  */
-function addMessage(s: Session, speaker: Speaker, text: string): Session {
+export function addMessage(s: Session, speaker: Speaker, text: string): Session {
   const messageCount = s.messageCount + 1;
   return {
     ...s,
@@ -173,16 +173,23 @@ export function createSession(
  * @param {Dialogue} dialogue - The dialogue data.
  * @param {Session} session - The current session.
  * @param {string} choiceId - The id the client sent.
+ * @param {string} [userText] - What to show as the user's line; defaults to the choice text.
+ *   Used when a typed question was matched to this choice (FR 6.1).
  * @returns {Session} The new session.
  * @throws {EngineError} 409 if the choice is not available right now.
  */
-export function applyChoice(dialogue: Dialogue, session: Session, choiceId: string): Session {
+export function applyChoice(
+  dialogue: Dialogue,
+  session: Session,
+  choiceId: string,
+  userText?: string,
+): Session {
   const node = dialogue.nodes[session.nodeId];
   const choice = node.choices?.find((c) => c.id === choiceId);
   if (!choice) throw new EngineError('That choice is not available', 409);
   if (isLocked(choice, session.trust)) throw new EngineError('That choice is locked', 409);
 
-  let s = addMessage(session, 'user', choice.text);
+  let s = addMessage(session, 'user', userText ?? choice.text);
   s = {
     ...s,
     trust: clampTrust(s.trust + (choice.trust ?? 0)),
