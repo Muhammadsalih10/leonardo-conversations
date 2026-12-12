@@ -1,6 +1,7 @@
 import express, { type Express, type NextFunction, type Request, type Response } from 'express';
 import helmet from 'helmet';
 import cors from 'cors';
+import { rateLimit } from 'express-rate-limit';
 import { healthRouter } from './routes/health.js';
 import { createConversationsRouter } from './routes/conversations.js';
 import { loadDialogue } from './engine/loadDialogue.js';
@@ -14,17 +15,31 @@ import type { Dialogue } from './engine/types.js';
  * @param {Dialogue} [dialogue] - Dialogue to use. If not given, leonardo.json is loaded
  *   and validated (FR 1.2).
  * @param {SessionStore} [store] - Session storage; a fresh in-memory storage if not given.
+ * @param {number} [requestsPerMinute] - Most API requests one IP address can make per minute.
  * @returns {Express} The configured Express app.
  */
 export function createApp(
   clientOrigin = 'http://localhost:5173',
   dialogue: Dialogue = loadDialogue(new URL('./data/leonardo.json', import.meta.url)),
   store: SessionStore = new SessionStore(),
+  requestsPerMinute = 100,
 ): Express {
   const app = express();
 
   app.use(helmet());
   app.use(cors({ origin: clientOrigin }));
+
+  // Rate limit: stops one client flooding the API. Over the limit gets 429 JSON (NFR 5.2).
+  app.use(
+    '/api',
+    rateLimit({
+      windowMs: 60 * 1000,
+      limit: requestsPerMinute,
+      standardHeaders: 'draft-7',
+      legacyHeaders: false,
+      message: { error: 'Too many requests, please slow down' },
+    }),
+  );
   app.use(express.json({ limit: '10kb' }));
 
   app.use('/api/health', healthRouter);
