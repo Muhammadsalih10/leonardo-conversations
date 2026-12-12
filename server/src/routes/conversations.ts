@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { Router, type NextFunction, type Request, type Response } from 'express';
 import { applyChoice, createSession, EngineError, toView } from '../engine/engine.js';
+import { askQuestion } from '../engine/questions.js';
 import type { SessionStore } from '../engine/sessionStore.js';
 import type { Dialogue, Session } from '../engine/types.js';
 
@@ -53,6 +54,21 @@ export function createConversationsRouter(dialogue: Dialogue, store: SessionStor
 
     // Throws EngineError (409) if the choice isn't allowed right now.
     const next = applyChoice(dialogue, session, choiceId);
+    store.save(next);
+    res.json(toView(dialogue, next));
+  });
+
+  // Ask a free-text question (FR 6.1). Length-limited and stored as plain text (NFR 5.4).
+  router.post('/:id/questions', (req, res) => {
+    const text: unknown = req.body?.text;
+    if (typeof text !== 'string' || text.trim().length === 0 || text.length > 300) {
+      res.status(400).json({ error: 'text must be a string of 1–300 characters' });
+      return;
+    }
+    const session = findSession(req, res);
+    if (!session) return;
+
+    const next = askQuestion(dialogue, session, text.trim());
     store.save(next);
     res.json(toView(dialogue, next));
   });
