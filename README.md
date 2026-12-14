@@ -25,7 +25,7 @@ npm install          # installs client and server
 npm run dev          # API on :3001, app on :5173
 ```
 
-Open http://localhost:5173.
+Open http://localhost:5173. The app uses the real server and dialogue by default. To work on the frontend without the server, add `VITE_USE_MOCK=true` to `client/.env.local`.
 
 Other commands:
 
