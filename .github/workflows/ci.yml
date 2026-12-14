@@ -30,6 +30,9 @@ jobs:
       - name: Run tests
         run: npm test
 
+      - name: Check dialogue graph (FR 6.2)
+        run: npm run check:dialogue
+
       - name: Build
         run: npm run build
 
