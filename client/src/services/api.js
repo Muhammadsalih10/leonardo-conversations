@@ -82,10 +82,10 @@ export const httpApi = {
     request(`/conversations/${encodeURIComponent(sessionId)}/restart`, { method: 'POST' }),
 };
 
-const useMock = import.meta.env.VITE_USE_MOCK !== 'false';
+const useMock = import.meta.env.VITE_USE_MOCK === 'true';
 
 /**
- * The client the app uses: the mock until VITE_USE_MOCK=false.
+ * The client the app uses: the real server, or the mock if VITE_USE_MOCK=true.
  * @type {ConversationApi}
  */
 export const api = useMock ? createMockApi() : httpApi;
