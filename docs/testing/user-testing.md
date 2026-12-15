@@ -24,9 +24,6 @@ Testing happened in two rounds:
 
 - P4 - P5 used the latest main on 14th December, which included free text questions (FR 6.1) and rate limiting (NFR 5.2). For these testers, task 5 was tested properly.
 
-This version was **before free text questions (FR 6.1) were merged** on 12th December at 12:00, so task 5 ("Type your own question") could not be completed.
-Testers were allowed to try it, and their reactions were noted, but it is not counted as a usability failure.
-
 ## Method
 
 - **5 testers** (P1 - P5) who hadn't seen the app before. Four used laptops and one used a phone.
@@ -37,25 +34,25 @@ Testers were allowed to try it, and their reactions were noted, but it is not co
 
 ## Results
 
-| Tester | Device | Seconds to start | Tasks they got stuck on | Engaging (1-5) | Easy to use (1-5) | Most confusing  | Liked most | Would change |
-| ------ | ------ | ---------------- | ------------------------------------------------------------- | -------------- | ----------------- | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
-| P1     | Laptop | 5    | Nothing       | 5    | 5    | Some of the wording  | The interactivity of it, how you can pick your own conversation. | Nothing |
-| P2     | Phone  | 7    | Finding Leonardo's trust level | 5   | 3   | The "type a question" box, which was not built yet | The facts in the notebook, and the layout| Nothing outside of the question box |
-| P3     | Laptop | 2  | Finding Leonardo's trust level, finding a fact and its source | 3.5   | 3   | The "type a question" box, which was not built yet | The ready made choices, because they did not have enough knowledge about Leonardo, to think of multiple questions to ask | Tell users at the start that there are several ending and their choices decide which one they get |
-| P4     | Laptop | 4    | Finding Leonardo's trust level | 4   | 2  | He can't answer simple questions that you would think to ask him (i.e. where he was born or what he invented), even worded exactly as it appears on the screen.  | Good that it gives a lot of response options once you've completed the conversation | Add more imagery for a workshop like experience, because it talks about things, but you don’t get a sense of what’s being talked about.|
-| P5     | Laptop | 4    | None | 3.5  | 4   | Didn’t really find it confusing but if it had to be anything its the trust system. | The narrative driven aspect of it, like the notebook section, to look back on info you learned. | Allowing for typed questions. |
+| Tester | Device | Seconds to start | Tasks they got stuck on                                       | Engaging (1-5) | Easy to use (1-5) | Most confusing                                                                                                                                                  | Liked most                                                                                                               | Would change                                                                                                                            |
+| ------ | ------ | ---------------- | ------------------------------------------------------------- | -------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| P1     | Laptop | 5                | Nothing                                                       | 5              | 5                 | Some of the wording                                                                                                                                             | The interactivity of it, how you can pick your own conversation.                                                         | Nothing                                                                                                                                 |
+| P2     | Phone  | 7                | Finding Leonardo's trust level                                | 5              | 3                 | The "type a question" box, which was not built yet                                                                                                              | The facts in the notebook, and the layout                                                                                | Nothing outside of the question box                                                                                                     |
+| P3     | Laptop | 2                | Finding Leonardo's trust level, finding a fact and its source | 3.5            | 3                 | The "type a question" box, which was not built yet                                                                                                              | The ready made choices, because they did not have enough knowledge about Leonardo, to think of multiple questions to ask | Tell users at the start that there are several ending and their choices decide which one they get                                       |
+| P4     | Laptop | 4                | Finding Leonardo's trust level                                | 4              | 2                 | He can't answer simple questions that you would think to ask him (i.e. where he was born or what he invented), even worded exactly as it appears on the screen. | Good that it gives a lot of response options once you've completed the conversation                                      | Add more imagery for a workshop like experience, because it talks about things, but you don’t get a sense of what’s being talked about. |
+| P5     | Laptop | 4                | None                                                          | 3.5            | 4                 | Didn’t really find it confusing but if it had to be anything its the trust system.                                                                              | The narrative driven aspect of it, like the notebook section, to look back on info you learned.                          | Allowing for typed questions.                                                                                                           |
 
 - P4 explained their easy to use score of 2: they would give 5 for the ready-made choices, but 1 for typing their own questions.
 
-**Averages:** 4.4 seconds to start, 4.2 for engaging, 3.8 for easy to use.
+**Averages:** 4.4 seconds to start, 4.2 for engaging, 3.4 for easy to use.
 
 In the first round (P1 - P3), the 2 sessions with younger participants took about 10 minutes, while the session with the older participant took about 20 minutes (this was due to them getting stuck for a while finding Leonardo's trust level, and reading some of the source materials provided in the notebook).
 
 ## Results against the requirements
 
-| Requirement | Target                                                                     | Result                                                                                             | Verdict     |
-| ----------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ----------- |
-| NFR 1.1     | Every tester starts a conversation within 10 seconds, with no instructions | 5 of 5 testers started within 10 seconds (2–7 seconds) | Met         |
+| Requirement | Target                                                                     | Result                                                                                                                               | Verdict     |
+| ----------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| NFR 1.1     | Every tester starts a conversation within 10 seconds, with no instructions | 5 of 5 testers started within 10 seconds (2–7 seconds)                                                                               | Met         |
 | NFR 1.2     | At least 4 of 5 testers rate both engaging and easy to use 4/5 or higher   | 1 of 5 testers rated both 4 or higher (P1). P2 and P4 gave low scores for easy to use (3 and 2), and P3 and P5 gave 3.5 for engaging | Not yet met |
 
 Every low score is linked to a problem below:
